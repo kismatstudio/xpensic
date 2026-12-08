@@ -1,7 +1,7 @@
 {
   "name": "xpensic",
   "version": "1.0.0",
-  "description": "XPENSIC — a lightweight expense tracker that runs entirely in the browser. No build step, no backend, no install.",
+  "description": "XPENSIC: a free, open-source expense tracker with end-to-end encryption and encrypted multi-device sync.",
   "private": true,
   "type": "module",
   "scripts": {
@@ -21,7 +21,7 @@
     "vanilla-js",
     "no-build"
   ],
-  "license": "UNLICENSED",
+  "license": "AGPL-3.0-only",
   "dependencies": {
     "libsodium-wrappers": "^0.7.16",
     "libsodium-wrappers-sumo": "^0.7.16",

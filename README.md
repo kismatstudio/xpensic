@@ -1,10 +1,17 @@
 # XPENSIC
 
-A lightweight expense tracker with browser-side end-to-end encryption,
-account authentication, and encrypted multi-device sync.
+A free, open-source expense tracker for your own money. Everything you
+enter is encrypted in your browser before it's uploaded, so nobody else
+can read it, including us.
 
-> **Status:** Encrypted-vault staging release.
+**[Use it at app.xpensic.com](https://app.xpensic.com)** ·
+[Website](https://www.xpensic.com) ·
+[License: AGPL-3.0](LICENSE) ·
+[Security](SECURITY.md)
+
+> **Status:** Live at [app.xpensic.com](https://app.xpensic.com). Free forever: no tiers, no paywalls, no ads.
 > Stack: HTML + CSS + Vanilla JavaScript, ES modules, no client build step.
+> Made by [Kismat Studio](https://kismatstudio.com).
 
 ---
 
@@ -163,9 +170,13 @@ in the count line (e.g. "2 of 5 expenses (category: Food · <2000)").
 ## Project layout
 
 ```
-Expense-tracker/
+xpensic/
+├── LICENSE                   # GNU AGPL-3.0
+├── SECURITY.md               # how to report a vulnerability
 ├── PLAN.md                   # original design + phased plan
 ├── README.md                 # this file
+├── server/                   # auth + encrypted-vault backend (see server/README.md)
+├── tests/                    # node test suite (npm test)
 ├── index.html                # entry point
 ├── dev-server.cjs           # tiny no-cache static server (CommonJS)
 ├── css/
@@ -249,8 +260,41 @@ that didn't make the v1 scope (and would each be their own phase):
 - Multi-currency per expense
 - Tags (in addition to categories)
 - Receipt uploads + OCR
-- Cloud sync and multi-user
 
 Each of these is a multi-day effort on its own. The current scope is
-deliberately tight: a polished, single-user, offline-first tool that does
-the basics really well.
+deliberately tight: a polished personal tool that does the basics really
+well, with your data encrypted end to end.
+
+---
+
+## Contributing
+
+Issues and pull requests are welcome.
+
+- **Bugs and ideas:** open an issue and tell us what you expected and
+  what happened instead. Screenshots help.
+- **Bigger changes:** open an issue first so we can agree on the
+  approach before you spend time on it.
+- **Pull requests:** branch off `staging` and open your PR against
+  `staging`. Run `npm test` before you push, and add a test when you fix
+  a bug.
+- **Anything touching encryption, keys or authentication** gets a
+  closer review. Please explain the change in plain words in the PR.
+
+Please don't report security problems in public issues. See
+[SECURITY.md](SECURITY.md) instead.
+
+---
+
+## License
+
+Copyright (C) 2026 Kismat Studio.
+
+XPENSIC is free software: you can redistribute it and/or modify it under
+the terms of the GNU Affero General Public License as published by the
+Free Software Foundation, version 3. See [LICENSE](LICENSE) for the full
+text.
+
+In short: you can use, study, change and self-host XPENSIC. If you run a
+modified version as a service for other people, you have to make your
+changed source code available to them under the same license.

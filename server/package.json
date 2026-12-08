@@ -28,5 +28,5 @@
   "devDependencies": {
     "wrangler": "^4.0.0"
   },
-  "license": "UNLICENSED"
+  "license": "AGPL-3.0-only"
 }
